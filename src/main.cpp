@@ -1,3 +1,10 @@
+/**
+ * WIO Lawn Watering Controller
+ *
+ * Author: James Belcher
+ * License: MIT
+ */
+
 #include <Arduino.h>
 #include <TFT_eSPI.h>
 #include <Wire.h>
